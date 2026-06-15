@@ -1,0 +1,28 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.5" filter="url(#filter0_f_204_2070)">
+<path d="M32 64C32 46.3269 46.3269 32 64 32C81.6731 32 96 46.3269 96 64C96 81.6731 81.6731 96 64 96C46.3269 96 32 81.6731 32 64Z" fill="url(#paint0_linear_204_2070)"/>
+</g>
+<mask id="path-2-inside-1_204_2070" fill="white">
+<path d="M32 64C32 46.3269 46.3269 32 64 32C81.6731 32 96 46.3269 96 64C96 81.6731 81.6731 96 64 96C46.3269 96 32 81.6731 32 64Z"/>
+</mask>
+<path d="M32 64C32 46.3269 46.3269 32 64 32C81.6731 32 96 46.3269 96 64C96 81.6731 81.6731 96 64 96C46.3269 96 32 81.6731 32 64Z" fill="url(#paint1_linear_204_2070)"/>
+<path d="M32 64M96 64M96 64M32 64M64 32M96 64M64 96M32 64M64 96V94C47.4315 94 34 80.5685 34 64H32H30C30 82.7777 45.2223 98 64 98V96ZM96 64H94C94 80.5685 80.5685 94 64 94V96V98C82.7777 98 98 82.7777 98 64H96ZM64 32V34C80.5685 34 94 47.4315 94 64H96H98C98 45.2223 82.7777 30 64 30V32ZM64 32V30C45.2223 30 30 45.2223 30 64H32H34C34 47.4315 47.4315 34 64 34V32Z" fill="#FB2C36" fill-opacity="0.4" mask="url(#path-2-inside-1_204_2070)"/>
+<path d="M60 76H54.6667C53.9594 76 53.2811 75.719 52.781 75.219C52.281 74.7189 52 74.0406 52 73.3333V54.6667C52 53.9594 52.281 53.2811 52.781 52.781C53.2811 52.281 53.9594 52 54.6667 52H60" stroke="#FF6467" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69.3334 70.6667L76 64L69.3334 57.3334" stroke="#FF6467" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76 64H60" stroke="#FF6467" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<filter id="filter0_f_204_2070" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="16" result="effect1_foregroundBlur_204_2070"/>
+</filter>
+<linearGradient id="paint0_linear_204_2070" x1="32" y1="32" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF6467"/>
+<stop offset="1" stop-color="#E7000B"/>
+</linearGradient>
+<linearGradient id="paint1_linear_204_2070" x1="32" y1="32" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FB2C36" stop-opacity="0.3"/>
+<stop offset="1" stop-color="#E7000B" stop-opacity="0.3"/>
+</linearGradient>
+</defs>
+</svg>

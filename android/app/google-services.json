@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "622515703131",
+    "project_id": "the-kashish-app",
+    "storage_bucket": "the-kashish-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:622515703131:android:a829d52746e09c3f245e7e",
+        "android_client_info": {
+          "package_name": "com.app.pffkashish"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "622515703131-jbabklbhi370s8qptio3aogc7i8pk12o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.pffkashish",
+            "certificate_hash": "903cd7ae494111bf897ec2022b85ff8a5cce514e"
+          }
+        },
+        {
+          "client_id": "622515703131-73nkbs2pfeoq86aednh8kn8nasamrs47.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQNLoKVU-RO1Cl9MCPslIcgXq0DdKHIUQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "622515703131-73nkbs2pfeoq86aednh8kn8nasamrs47.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "622515703131-s86rarujsvrs48di32antstfi3e1fvmr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.kashishpff",
+                "app_store_id": "6768746055"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
